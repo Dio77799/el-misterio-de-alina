@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El misterio de Alina</title>
+<meta name="description" content="Un libro animado de drama, misterio y suspenso hecho para Alina: nueve pruebas, una criatura del río, un retrato de terror, un ritual de metal y electrónica, un veredicto y un espejo.">
+<meta name="theme-color" content="#070509">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%239e1029'/%3E%3Cpath d='M32 13c-9 0-15 6-15 14 0 5 2 8 6 10v6h18v-6c4-2 6-5 6-10 0-8-6-14-15-14z' fill='%23ede1cc'/%3E%3Ccircle cx='26' cy='28' r='3.5' fill='%239e1029'/%3E%3Ccircle cx='38' cy='28' r='3.5' fill='%239e1029'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Share+Tech+Mono&family=UnifrakturMaguntia&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body class="cerrado">
+
+<!-- Piezas compartidas: degradados y símbolos -->
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="g-lacre" cx="38%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#ff5a6c"/>
+      <stop offset=".3" stop-color="#c0142f"/>
+      <stop offset=".75" stop-color="#6e0716"/>
+      <stop offset="1" stop-color="#3a030b"/>
+    </radialGradient>
+    <radialGradient id="g-hueso" cx="42%" cy="32%" r="78%">
+      <stop offset="0" stop-color="#f6eddb"/>
+      <stop offset=".55" stop-color="#dccbae"/>
+      <stop offset="1" stop-color="#9c8a6e"/>
+    </radialGradient>
+    <radialGradient id="g-ojo">
+      <stop offset="0" stop-color="#ffe1e5"/>
+      <stop offset=".25" stop-color="#ff2a4a"/>
+      <stop offset=".62" stop-color="#b3122b" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#b3122b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="g-pluma" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#231c33"/>
+      <stop offset=".55" stop-color="#0e0b14"/>
+      <stop offset="1" stop-color="#050407"/>
+    </linearGradient>
+    <linearGradient id="g-ala" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a2340"/>
+      <stop offset="1" stop-color="#09080d"/>
+    </linearGradient>
+  </defs>
+
+  <symbol id="lacre" viewBox="0 0 200 200">
+    <path d="M100 6C126 4 146 16 162 30C184 48 196 74 193 100C197 128 184 152 166 168C148 186 124 196 100 193C72 197 48 184 32 166C14 150 4 126 7 100C3 72 16 48 34 32C52 14 74 3 100 6Z" fill="url(#g-lacre)"/>
+    <path d="M100 6C126 4 146 16 162 30C184 48 196 74 193 100" fill="none" stroke="rgba(255,200,200,.35)" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="100" cy="100" r="64" fill="none" stroke="rgba(40,0,6,.55)" stroke-width="7"/>
+    <circle cx="100" cy="100" r="57" fill="none" stroke="rgba(255,170,170,.28)" stroke-width="1.5"/>
+    <text x="100" y="104" text-anchor="middle" dominant-baseline="central" font-family="UnifrakturMaguntia, 'Old English Text MT', serif" font-size="92" fill="#4f0510" stroke="rgba(255,150,150,.35)" stroke-width="1">A</text>
+  </symbol>
+
+  <symbol id="orn" viewBox="0 0 220 24">
+    <path d="M0 12h82M138 12h82" stroke="currentColor" stroke-width="1"/>
+    <path d="M82 12c6-7 12-7 16 0-4 7-10 7-16 0zM138 12c-6-7-12-7-16 0 4 7 10 7 16 0z" fill="none" stroke="currentColor"/>
+    <path d="M110 3c-5 0-8 3.5-8 7.5 0 2.5 1.2 4.2 3 5.2v3.3h10v-3.3c1.8-1 3-2.7 3-5.2C118 6.5 115 3 110 3z" fill="currentColor"/>
+    <circle cx="106.8" cy="10.6" r="1.9" fill="#120d0f"/>
+    <circle cx="113.2" cy="10.6" r="1.9" fill="#120d0f"/>
+    <path d="M110 13.2l-1.1 2.2h2.2z" fill="#120d0f"/>
+  </symbol>
+
+  <symbol id="esquina" viewBox="0 0 80 80">
+    <path d="M4 76V20C4 11 11 4 20 4h56" fill="none" stroke="currentColor" stroke-width="3"/>
+    <path d="M14 76V28c0-8 6-14 14-14h48" fill="none" stroke="currentColor" stroke-width="1.2"/>
+    <circle cx="20" cy="20" r="5" fill="currentColor"/>
+    <path d="M28 28c10 0 14 6 14 14M28 28c0 10 6 14 14 14" fill="none" stroke="currentColor" stroke-width="1.4"/>
+  </symbol>
+
+  <symbol id="ave" viewBox="0 0 60 30">
+    <path d="M0 12C10 4 20 4 28 14L30 18L32 14C40 4 50 4 60 12C50 9 42 12 34 20L30 27L26 20C18 12 10 9 0 12Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="dino" viewBox="0 0 64 40">
+    <path fill="currentColor" stroke="none" d="M2 26C10 24 18 23 24 23C26 14 31 6 38 6C44 6 47 13 48 20C50 18 53 17 56 18L63 19L62 21L56 22C54 24 51 25 48 25L46 32L44 32L44 26C40 27 36 27 33 26L32 33L30 33L30 26C20 27 10 27 2 26Z"/>
+  </symbol>
+
+  <symbol id="ico-sonido" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="ico-mudo" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="ico-play" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></symbol>
+  <symbol id="ico-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1.5" fill="currentColor"/></symbol>
+  <symbol id="flecha-der" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="flecha-izq" viewBox="0 0 24 24"><path d="M20 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<div class="libro" id="libro">
+
+  <!-- ================= TAPA ================= -->
+  <div class="tapa" id="tapa">
+    <div class="tapa-cara tapa-frente">
+      <svg class="esquina e1" aria-hidden="true"><use href="#esquina"/></svg>
+      <svg class="esquina e2" aria-hidden="true"><use href="#esquina"/></svg>
+      <svg class="esquina e3" aria-hidden="true"><use href="#esquina"/></svg>
+      <svg class="esquina e4" aria-hidden="true"><use href="#esquina"/></svg>
+      <div class="tapa-centro">
+        <p class="tapa-sup">Una novela de drama, misterio y suspenso</p>
+        <h1 class="tapa-titulo"><span class="tapa-de">El misterio de</span><span class="tapa-nombre">Alina</span></h1>
+        <svg class="emblema" id="emblema" viewBox="-200 -200 400 400" aria-hidden="true"></svg>
+        <p class="tapa-inf">Seis capítulos · Nueve pruebas · Un espejo</p>
+      </div>
+      <div class="broche">
+        <button id="romper" class="lacre" type="button" aria-label="Romper el sello y abrir el libro">
+          <span class="lacre-mitad izq"><svg viewBox="0 0 200 200"><use href="#lacre"/></svg></span>
+          <span class="lacre-mitad der"><svg viewBox="0 0 200 200"><use href="#lacre"/></svg></span>
+        </button>
+      </div>
+      <p class="tapa-pista">Rompe el sello para abrir el libro · sube el volumen</p>
+    </div>
+    <div class="tapa-cara tapa-dentro" aria-hidden="true"><p>Ex libris<br><span>Alina</span></p></div>
+  </div>
+
+  <div class="sombra-giro" id="sombra-giro" aria-hidden="true"></div>
+
+  <!-- ================= PRÓLOGO ================= -->
+  <article class="hoja" id="prologo" data-cap="Prólogo" aria-label="Prólogo">
+    <div class="hoja-contenido">
+      <header class="cabecera-hoja"><span>El misterio de Alina</span><span>Prólogo</span></header>
+      <div class="prologo">
+        <div class="prologo-texto">
+          <p class="cap-num">Prólogo</p>
+          <h2 class="cap-titulo">La noche sin luna</h2>
+          <blockquote class="epigrafe"><p>«Todo lo que vemos o parecemos no es más que un sueño dentro de un sueño.»</p><cite>Edgar Allan Poe</cite></blockquote>
+          <div class="narracion">
+            <p class="capitular" data-escribir>Era una noche sin luna cuando el cuervo encontró el libro. Estaba sobre una pila de códigos de leyes, junto a una calavera que sonreía y una vela que nadie había encendido, pero que no se apagaba.</p>
+            <p data-escribir>En la primera página, con tinta roja, había una sola pregunta: ¿quién es ella? Alguien que pinta el miedo hasta volverlo hermoso, que pone en orden el caos con una mirada, que estudia leyes con metal en los audífonos y que tiene por guardián a un espinosaurio.</p>
+            <p data-escribir>Seis capítulos. Nueve pruebas. Un espejo al final del pasillo. Esta es la investigación.</p>
+          </div>
+        </div>
+        <figure class="vanitas">
+          <svg id="vanitas" viewBox="0 0 600 520" role="img" aria-label="Una calavera sobre libros de leyes, con un cuervo encima y una vela encendida"></svg>
+          <p class="dice vanitas-dice" id="vanitas-dice" aria-live="polite"></p>
+          <figcaption>Toca la calavera, el cuervo o la vela.</figcaption>
+        </figure>
+      </div>
+      <section class="protagonista revelar" aria-label="La protagonista">
+        <p class="pre">La protagonista</p>
+        <p class="nombre" data-texto="Alina">Alina</p>
+        <p class="rotador">Hoy, como siempre: <span id="rotador">la más linda del reino</span></p>
+      </section>
+      <footer class="pie-hoja">
+        <p class="intriga">El cuervo sabía la respuesta desde el principio. Pero no la iba a decir. Todavía no.</p>
+        <nav class="pasar" aria-label="Pasar página"><span></span><span class="folio">— 1 —</span><button class="boton-hoja" type="button" data-pasar="1">Pasar la página <svg aria-hidden="true"><use href="#flecha-der"/></svg></button></nav>
+      </footer>
+    </div>
+  </article>
+
+  <!-- ================= I · LAS PRUEBAS ================= -->
+  <article class="hoja" id="pruebas" data-cap="Capítulo I" aria-label="Capítulo I: Las pruebas">
+    <div class="hoja-contenido">
+      <header class="cabecera-hoja"><span>El misterio de Alina</span><span>Capítulo I</span></header>
+      <header class="apertura">
+        <p class="cap-num">Capítulo I</p>
+        <h2 class="cap-titulo">Las pruebas</h2>
+        <svg class="ornamento" aria-hidden="true"><use href="#orn"/></svg>
+        <blockquote class="epigrafe"><p>«Cuando has eliminado lo imposible, lo que queda, por improbable que parezca, tiene que ser la verdad.»</p><cite>Arthur Conan Doyle, El signo de los cuatro</cite></blockquote>
+      </header>
+      <div class="narracion">
+        <p class="capitular" data-escribir>Los cuervos trajeron las pruebas una por una y las dejaron caer sobre la mesa, sin orden alguno. Cualquiera las habría leído así, revueltas. Ella no: ella las habría puesto en orden antes de leer la primera.</p>
+      </div>
+      <div class="mesa-controles">
+        <button id="ordenar" class="boton" type="button">Poner la evidencia en orden</button>
+        <p id="estado-orden" class="estado" aria-live="polite">9 pruebas fuera de lugar</p>
+      </div>
+      <div id="mesa" class="mesa"></div>
+      <div class="lectura" aria-live="polite">
+        <p class="lectura-tit" id="lectura-tit">Lectura de la prueba</p>
+        <p id="lectura-texto">Voltea una prueba para leerla.</p>
+      </div>
+      <footer class="pie-hoja">
+        <p class="intriga">Alguien vio algo más esa noche, en el río. Algo enorme, con una vela encendida en la espalda.</p>
+        <nav class="pasar" aria-label="Pasar página"><button class="boton-hoja" type="button" data-pasar="-1"><svg aria-hidden="true"><use href="#flecha-izq"/></svg> Página anterior</button><span class="folio">— 2 —</span><button class="boton-hoja" type="button" data-pasar="1">Pasar la página <svg aria-hidden="true"><use href="#flecha-der"/></svg></button></nav>
+      </footer>
+    </div>
+  </article>
+
+  <!-- ================= II · LA CRIATURA DEL RÍO ================= -->
+  <article class="hoja" id="criatura" data-cap="Capítulo II" aria-label="Capítulo II: La criatura del río">
+    <div class="hoja-contenido">
+      <header class="cabecera-hoja"><span>El misterio de Alina</span><span>Capítulo II</span></header>
+      <header class="apertura">
+        <p class="cap-num">Capítulo II</p>
+        <h2 class="cap-titulo">La criatura del río</h2>
+        <svg class="ornamento" aria-hidden="true"><use href="#orn"/></svg>
+        <blockquote class="epigrafe"><p>«Cuidado; porque no conozco el miedo y, por tanto, soy poderoso.»</p><cite>Mary Shelley, Frankenstein</cite></blockquote>
+      </header>
+      <div class="narracion">
+        <p class="capitular" data-escribir>Los pescadores del río juraban haberla visto: una sombra de catorce metros que cruzaba el agua bajo la luna, con una vela encendida en la espalda. Nadie se le acercaba. Nadie, excepto ella.</p>
+        <p data-escribir>Desde entonces la criatura tiene dueña. La sigue con la mirada, ruge cuando la tocan y, cuando suena música en el sótano, cabecea al ritmo.</p>
+      </div>
+
+      <div class="escenario revelar" id="escenario">
+        <svg id="espino-svg" class="espino-svg" viewBox="0 0 800 420" role="img" aria-labelledby="espino-tit" style="--vela-a:#3a0510;--vela-b:#e3183f;--vela-brillo:rgba(227,24,63,.85)">
+          <title id="espino-tit">Un espinosaurio con la vela encendida, de pie en un río bajo la luna</title>
+          <defs>
+            <linearGradient id="g-vela" x1="0" y1="1" x2="0" y2="0">
+              <stop offset="0" style="stop-color:var(--vela-a)"/>
+              <stop offset=".55" style="stop-color:var(--vela-b);stop-opacity:.85"/>
+              <stop offset="1" style="stop-color:var(--vela-b)"/>
+            </linearGradient>
+            <linearGradient id="g-piel" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#40524a"/>
+              <stop offset=".55" stop-color="#26332e"/>
+              <stop offset="1" stop-color="#6f604d"/>
+            </linearGradient>
+            <linearGradient id="g-piel-osc" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#25302b"/>
+              <stop offset="1" stop-color="#151c19"/>
+            </linearGradient>
+            <linearGradient id="g-agua" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#0b2a30" stop-opacity=".9"/>
+              <stop offset="1" stop-color="#05090c"/>
+            </linearGradient>
+            <radialGradient id="g-luna" cx="45%" cy="40%" r="60%">
+              <stop offset="0" stop-color="#ffe9e4"/>
+              <stop offset=".6" stop-color="#e8b3ad"/>
+              <stop offset="1" stop-color="#b8545a"/>
+            </radialGradient>
+            <radialGradient id="g-halo">
+              <stop offset="0" stop-color="#e3183f" stop-opacity=".35"/>
+              <stop offset="1" stop-color="#e3183f" stop-opacity="0"/>
+            </radialGradient>
+            <path id="pierna" d="M305 248 C332 238 360 258 357 288 C355 302 349 312 350 326 L354 352 L336 356 C332 344 331 334 332 324 C318 306 296 280 305 248 Z"/>
+            <path id="tope-aleta" d="M282 200 C240 180 170 178 110 195 C80 203 55 211 26 220"/>
+          </defs>
+          <circle cx="170" cy="92" r="130" fill="url(#g-halo)"/>
+          <circle class="luna" cx="170" cy="92" r="50" fill="url(#g-luna)"/>
+          <g id="estrellas"></g>
+          <g id="ruinas"></g>
+          <rect x="0" y="322" width="800" height="98" fill="url(#g-agua)"/>
+          <g fill="#e8b3ad" opacity=".28"><rect x="150" y="332" width="40" height="2" rx="1"/><rect x="157" y="340" width="26" height="2" rx="1"/><rect x="163" y="348" width="14" height="2" rx="1"/></g>
+          <g class="pez"><path d="M140 338c6-6 16-6 22 0-6 6-16 6-22 0z" fill="#9fd9de"/><path d="M140 338l-7-5v10z" fill="#9fd9de"/></g>
+          <g id="olas-fondo" class="olas-fondo"></g>
+          <g id="espino" class="espino">
+            <g class="respira">
+              <g class="vela-espino">
+                <path d="M318 199 C330 120 380 50 440 40 C495 34 530 100 548 193 Z" fill="url(#g-vela)"/>
+                <g id="espinas" stroke="rgba(0,0,0,.35)" stroke-width="2.2" stroke-linecap="round"></g>
+                <path id="vela-borde" d="M318 199 C330 120 380 50 440 40 C495 34 530 100 548 193" fill="none" style="stroke:var(--vela-b)" stroke-width="2.5"/>
+              </g>
+              <use href="#pierna" fill="url(#g-piel-osc)"/>
+              <g class="cola">
+                <path d="M282 200 C240 180 170 178 110 195 C80 203 55 211 26 220 C60 214 92 210 122 207 C182 201 232 199 282 200 Z" fill="url(#g-vela)" opacity=".75"/>
+                <path d="M262 266 C214 278 152 266 102 248 C80 240 56 231 26 224 C60 230 100 237 140 243 C190 252 228 259 262 266 Z" fill="url(#g-vela)" opacity=".45"/>
+                <g id="espinas-cola" stroke="rgba(0,0,0,.3)" stroke-width="1.6" stroke-linecap="round"></g>
+                <path class="piel" d="M306 198 C250 196 180 200 110 210 C80 214 50 218 22 222 C50 228 90 234 130 240 C200 252 260 262 302 274 Z" fill="url(#g-piel)"/>
+                <g fill="none" stroke="rgba(0,0,0,.26)" stroke-width="6" stroke-linecap="round"><path d="M240 202 C243 214 242 226 238 236"/><path d="M190 206 C192 216 191 226 188 234"/><path d="M140 211 C141 219 140 226 138 232"/></g>
+              </g>
+              <path class="piel" d="M300 200 C360 182 460 178 530 192 C560 198 585 186 600 172 L618 196 C600 225 575 250 545 268 C500 292 400 298 330 282 C300 275 285 255 285 235 C285 220 290 207 300 200 Z" fill="url(#g-piel)"/>
+              <g fill="none" stroke="rgba(0,0,0,.28)" stroke-width="7" stroke-linecap="round">
+                <path d="M372 194 C376 214 374 232 368 248"/>
+                <path d="M414 190 C418 212 416 232 410 250"/>
+                <path d="M456 190 C460 210 458 230 452 246"/>
+                <path d="M498 194 C501 210 499 226 494 240"/>
+              </g>
+              <path d="M340 278 C400 290 480 286 540 262" fill="none" stroke="rgba(236,220,190,.18)" stroke-width="5" stroke-linecap="round"/>
+              <use href="#pierna" x="36" fill="url(#g-piel)"/>
+              <path class="piel" d="M538 248 C552 252 563 266 561 284 C562 290 566 294 572 297 L563 298 L568 305 L558 300 L556 307 L551 297 C549 282 540 270 530 262 Z" fill="url(#g-piel)"/>
+              <g class="cabeza-bob">
+                <g id="cabeza">
+                  <path class="boca" d="M612 199 L780 175 L768 246 L618 212 Z" fill="#3a0610"/>
+                  <path class="boca" d="M630 206 C680 214 720 222 750 226 C720 214 680 206 640 200 Z" fill="#8a2333"/>
+                  <g id="mandibula">
+                    <path class="piel" d="M610 202 C640 193 690 188 772 182 C780 182 781 189 773 190 C722 194 672 200 624 214 Z" fill="url(#g-piel)"/>
+                    <g id="dientes-inf" fill="#efe6d2"></g>
+                  </g>
+                  <path class="piel" d="M586 170 C608 150 640 140 668 146 C692 151 724 157 772 163 C784 164 788 171 781 176 C760 179 722 181 692 183 C662 186 634 193 612 202 Z" fill="url(#g-piel)"/>
+                  <path d="M640 148 C646 134 662 133 668 147 Z" style="fill:var(--vela-b)" opacity=".85"/>
+                  <g id="dientes-sup" fill="#efe6d2"></g>
+                  <ellipse cx="712" cy="162" rx="4.5" ry="1.6" fill="#0d1210"/>
+                  <path d="M628 152 C638 146 652 146 660 152" fill="none" stroke="rgba(0,0,0,.35)" stroke-width="3" stroke-linecap="round"/>
+                  <g id="ojo-espino">
+                    <ellipse cx="646" cy="159" rx="8.5" ry="6.5" fill="#0d1210"/>
+                    <circle class="iris" cx="646" cy="159" r="5.4" fill="#f2d64b"/>
+                    <ellipse id="pupila-espino" cx="646" cy="159" rx="1.6" ry="4.4" fill="#140a00"/>
+                    <circle cx="648" cy="156.6" r="1.2" fill="#fff" opacity=".8"/>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+          <g id="olas" class="olas-frente"></g>
+        </svg>
+        <div id="burbuja" class="burbuja" role="status" aria-live="polite"><b id="burbuja-quien">Spino dice</b><span id="burbuja-texto"></span></div>
+      </div>
+
+      <div class="mandos">
+        <button id="rugir" class="boton boton-sangre" type="button">Hacerlo rugir</button>
+        <label class="campo">Nómbralo <input id="nombre-espino" type="text" maxlength="18" placeholder="Spino" autocomplete="off"></label>
+        <div class="campo"><span>Color de la vela</span><div class="chips" id="chips-vela" role="group" aria-label="Color de la vela"></div></div>
+        <p class="contador" id="contador-rugidos">Rugidos de cariño: 0</p>
+      </div>
+
+      <h3 class="subtitulo">Expediente de la criatura</h3>
+      <div class="fichas">
+        <article class="ficha revelar"><span class="ficha-num">Folio 1 · Nombre</span><h4>Lagarto espinoso de Egipto</h4><p><i>Spinosaurus aegyptiacus</i>. Lo describió Ernst Stromer en 1915. Aquellos primeros fósiles se perdieron en un bombardeo sobre Múnich en 1944.</p></article>
+        <article class="ficha revelar"><span class="ficha-num">Folio 2 · Tamaño</span><h4>Unos catorce metros</h4><p>Uno de los dinosaurios carnívoros más largos que se conocen: más largo que un tiranosaurio.</p></article>
+        <article class="ficha revelar"><span class="ficha-num">Folio 3 · Época</span><h4>El Cretácico</h4><p>Vivió hace unos 99 a 93 millones de años, en los ríos de lo que hoy es el norte de África (Marruecos y Egipto).</p></article>
+        <article class="ficha revelar"><span class="ficha-num">Folio 4 · La vela</span><h4>Espinas de 1.65 m</h4><p>Salían de sus vértebras y estaban cubiertas de piel. Una de las ideas es que servía para lucirse: sí, era presumido.</p></article>
+        <article class="ficha revelar"><span class="ficha-num">Folio 5 · Dieta</span><h4>Pescador</h4><p>Hocico largo como de cocodrilo y dientes cónicos para atrapar peces enormes, como el pez sierra <i>Onchopristis</i>.</p></article>
+        <article class="ficha revelar"><span class="ficha-num">Folio 6 · La cola</span><h4>Un remo</h4><p>En 2020 se describió su cola: alta y plana como un remo. Señal de que pasaba buena parte de su vida en el agua.</p></article>
+      </div>
+
+      <footer class="pie-hoja">
+        <p class="intriga">En el ático, mientras tanto, un retrato esperaba que alguien le pintara el miedo.</p>
+        <nav class="pasar" aria-label="Pasar página"><button class="boton-hoja" type="button" data-pasar="-1"><svg aria-hidden="true"><use href="#flecha-izq"/></svg> Página anterior</button><span class="folio">— 3 —</span><button class="boton-hoja" type="button" data-pasar="1">Pasar la página <svg aria-hidden="true"><use href="#flecha-der"/></svg></button></nav>
+      </footer>
+    </div>
+  </article>
+
+  <!-- ================= III · EL RETRATO ================= -->
+  <article class="hoja" id="retrato" data-cap="Capítulo III" aria-label="Capítulo III: El retrato">
+    <div class="hoja-contenido">
+      <header class="cabecera-hoja"><span>El misterio de Alina</span><span>Capítulo III</span></header>
+      <header class="apertura">
+        <p class="cap-num">Capítulo III</p>
+        <h2 class="cap-titulo">El retrato</h2>
+        <svg class="ornamento" aria-hidden="true"><use href="#orn"/></svg>
+        <blockquote class="epigrafe"><p>«Todo retrato pintado con sentimiento es un retrato del artista, no del modelo.»</p><cite>Oscar Wilde, El retrato de Dorian Gray</cite></blockquote>
+      </header>
+      <div class="narracion">
+        <p class="capitular" data-escribir>En el ático había un retrato sin terminar. Tenía rostro, pero no tenía historia. Dicen que solo ella sabe pintarle el miedo a una cara sin quitarle lo bonito: sangre que gotea de verdad, puntadas, grietas de muñeca rota, alas de cuervo y luz de neón.</p>
+      </div>
+      <div class="estudio">
+        <div class="lienzo-marco revelar">
+          <canvas id="lienzo-base" aria-hidden="true"></canvas>
+          <canvas id="lienzo-pintura" aria-label="Lienzo para pintar con el mouse o el dedo"></canvas>
+        </div>
+        <div class="paleta">
+          <fieldset class="grupo"><legend>Herramienta</legend><div class="herramientas" id="herramientas"></div></fieldset>
+          <fieldset class="grupo"><legend>Color <span class="color-nombre" id="color-nombre"></span></legend><div class="colores" id="colores"></div></fieldset>
+          <fieldset class="grupo"><legend>Tamaño <output id="tam-valor">14</output></legend><input type="range" id="tam" min="2" max="60" value="14" aria-label="Tamaño del pincel"></fieldset>
+          <div class="acciones">
+            <button id="look" class="boton boton-chico" type="button">Look de inspiración</button>
+            <button id="deshacer" class="boton boton-chico" type="button">Deshacer</button>
+            <button id="limpiar" class="boton boton-chico" type="button">Limpiar</button>
+            <button id="guardar" class="boton boton-chico boton-sangre" type="button">Guardar obra</button>
+          </div>
+          <p class="nota" id="nota-look">Pinta encima con el mouse o con el dedo. El look de inspiración cambia cada vez.</p>
+        </div>
+      </div>
+      <footer class="pie-hoja">
+        <p class="intriga">Abajo, en el sótano, algo empezó a sonar. Dieciséis golpes. Siempre en orden.</p>
+        <nav class="pasar" aria-label="Pasar página"><button class="boton-hoja" type="button" data-pasar="-1"><svg aria-hidden="true"><use href="#flecha-izq"/></svg> Página anterior</button><span class="folio">— 4 —</span><button class="boton-hoja" type="button" data-pasar="1">Pasar la página <svg aria-hidden="true"><use href="#flecha-der"/></svg></button></nav>
+      </footer>
+    </div>
+  </article>
+
+  <!-- ================= IV · EL RITUAL ================= -->
+  <article class="hoja" id="ritual" data-cap="Capítulo IV" aria-label="Capítulo IV: El ritual">
+    <div class="hoja-contenido">
+      <header class="cabecera-hoja"><span>El misterio de Alina</span><span>Capítulo IV</span></header>
+      <header class="apertura">
+        <p class="cap-num">Capítulo IV</p>
+        <h2 class="cap-titulo">El ritual</h2>
+        <svg class="ornamento" aria-hidden="true"><use href="#orn"/></svg>
+        <blockquote class="epigrafe"><p>«Sin música, la vida sería un error.»</p><cite>Friedrich Nietzsche</cite></blockquote>
+      </header>
+      <div class="narracion">
+        <p class="capitular" data-escribir>A medianoche, del sótano subía un ritmo. Primero un bombo, luego la caja, después una guitarra que sonaba como una tormenta. Era un ritual y, como todo lo suyo, tenía orden: compases de cuatro, dieciséis pasos, ni uno fuera de lugar.</p>
+      </div>
+      <div class="consola revelar" id="consola">
+        <div class="consola-arriba">
+          <button id="play" class="boton-play" type="button" aria-pressed="false" aria-label="Tocar"><svg aria-hidden="true"><use href="#ico-play"/></svg></button>
+          <div class="presets" role="group" aria-label="Estilos">
+            <button class="boton boton-chico" type="button" data-preset="metal">Metal</button>
+            <button class="boton boton-chico" type="button" data-preset="electro">Electrónico</button>
+            <button class="boton boton-chico" type="button" data-preset="darksynth">Darksynth</button>
+            <button class="boton boton-chico" type="button" id="azar">Al azar, pero en orden</button>
+            <button class="boton boton-chico" type="button" id="vaciar">Vaciar</button>
+          </div>
+          <label class="tempo">Tempo <input type="range" id="bpm" min="60" max="200" value="150"> <output id="bpm-valor">150</output> BPM</label>
+          <button id="timbre" class="boton boton-chico" type="button">Timbre: Metal</button>
+        </div>
+        <canvas id="visual" class="visual" aria-hidden="true"></canvas>
+        <div class="rejilla-scroll"><div id="rejilla" class="rejilla"></div></div>
+        <p class="nota">Toca un cuadro para encender un paso, o arrastra para pintar varios. La música sigue sonando aunque pases la página: la criatura del río cabecea con ella.</p>
+      </div>
+      <footer class="pie-hoja">
+        <p class="intriga">Cuando la música paró, alguien tocó la puerta del tribunal.</p>
+        <nav class="pasar" aria-label="Pasar página"><button class="boton-hoja" type="button" data-pasar="-1"><svg aria-hidden="true"><use href="#flecha-izq"/></svg> Página anterior</button><span class="folio">— 5 —</span><button class="boton-hoja" type="button" data-pasar="1">Pasar la página <svg aria-hidden="true"><use href="#flecha-der"/></svg></button></nav>
+      </footer>
+    </div>
+  </article>
+
+  <!-- ================= V · EL VEREDICTO ================= -->
+  <article class="hoja" id="veredicto" data-cap="Capítulo V" aria-label="Capítulo V: El veredicto">
+    <div class="hoja-contenido">
+      <header class="cabecera-hoja"><span>El misterio de Alina</span><span>Capítulo V</span></header>
+      <header class="apertura">
+        <p class="cap-num">Capítulo V</p>
+        <h2 class="cap-titulo">El veredicto</h2>
+        <svg class="ornamento" aria-hidden="true"><use href="#orn"/></svg>
+        <blockquote class="epigrafe"><p>«Fiat iustitia, ruat caelum.» Hágase justicia, aunque se caiga el cielo.</p><cite>Máxima latina</cite></blockquote>
+      </header>
+      <div class="narracion">
+        <p class="capitular" data-escribir>El tribunal se reunió a puerta cerrada. Afuera llovía. Adentro, sobre la mesa, había un decreto lacrado, escrito para alguien que estudia leyes y que entendería cada palabra.</p>
+      </div>
+      <article class="pergamino revelar" id="pergamino">
+        <p class="decreto-pre">República de las Cosas Bellas · Decreto N.º 1</p>
+        <h3 class="decreto-titulo">Código Alina</h3>
+        <p class="considerando"><b>Considerando</b> que la belleza, cuando además es inteligente, merece quedar por escrito.</p>
+        <p class="considerando"><b>Considerando</b> que el orden no es frialdad, sino una manera de cuidar lo que se quiere.</p>
+        <p class="considerando"><b>Considerando</b> que el metal, la electrónica, la pintura de terror, los cuervos, las calaveras y un espinosaurio pueden convivir en una sola persona sin contradicción alguna.</p>
+        <p class="portanto"><b>Por tanto,</b> en uso de las facultades que le confiere el corazón, se</p>
+        <p class="decreta">Decreta</p>
+        <div class="articulo revelar"><h4><span>Artículo 1.</span> De la belleza</h4><p>La belleza de Alina es un hecho notorio y, como tal, no necesita prueba. Quien la ponga en duda carga con la prueba en contrario, que no existe.</p></div>
+        <div class="articulo revelar"><h4><span>Artículo 2.</span> Del arte</h4><p>Todo pincel, brocha o paleta en sus manos adquiere fuerza de ley. Lo que pinta, aunque dé miedo, se declara obra de arte con efecto inmediato.</p></div>
+        <div class="articulo revelar"><h4><span>Artículo 3.</span> Del orden</h4><p>Queda prohibido el desorden en su presencia, con una sola excepción: el mosh pit.</p></div>
+        <div class="articulo revelar"><h4><span>Artículo 4.</span> De la música</h4><p>El volumen mínimo legal para el metal es «alto». La electrónica se rige por el bajo, que deberá sentirse en el pecho.</p></div>
+        <div class="articulo revelar"><h4><span>Artículo 5.</span> De las aves y las calaveras</h4><p>Los cuervos quedan autorizados a seguirla y a recordar su rostro para siempre. Las calaveras, a sonreírle sin motivo aparente.</p></div>
+        <div class="articulo revelar"><h4><span>Artículo 6.</span> Del espinosaurio</h4><p>Se nombra al Espinosaurio guardián vitalicio de Alina, con facultades para rugir en su defensa y cabecear al ritmo de su música.</p></div>
+        <div class="articulo revelar"><h4><span>Artículo 7.</span> De la sonrisa</h4><p>Su sonrisa produce efectos <i>erga omnes</i>: es oponible a todos y desarma cualquier mal día.</p></div>
+        <div class="articulo revelar"><h4><span>Artículo 8.</span> De la interpretación</h4><p>En caso de duda, se interpretará siempre a favor de Alina (<i>in dubio, pro Alina</i>).</p></div>
+        <div class="articulo revelar"><h4><span>Artículo 9.</span> De la vigencia</h4><p>Este Código entra en vigor en el momento en que ella lo lee. Es irrevocable, tiene autoridad de cosa juzgada y no admite recurso alguno.</p></div>
+        <div class="firma revelar">
+          <div class="lacre-firma" aria-hidden="true"><svg viewBox="0 0 200 200"><use href="#lacre"/></svg></div>
+          <div><p>Dado en la Sala del Espinosaurio, a los veintiocho días del mes de noviembre del año dos mil veintiséis.</p><p class="firmante">El Cuervo · Secretario de Actas</p></div>
+        </div>
+      </article>
+      <div class="tribunal revelar">
+        <button id="mazo" class="mazo-boton" type="button">
+          <svg class="mazo" viewBox="0 0 120 120" aria-hidden="true">
+            <rect x="4" y="94" width="56" height="12" rx="3" fill="#3a2516"/>
+            <rect x="8" y="90" width="48" height="6" rx="2" fill="#5b3a22"/>
+            <g class="mazo-g">
+              <rect x="40" y="46" width="64" height="8" rx="4" fill="#6b4428"/>
+              <rect x="16" y="28" width="30" height="44" rx="7" fill="#7a4e2c"/>
+              <rect x="22" y="28" width="5" height="44" fill="#c9a24a"/>
+              <rect x="35" y="28" width="5" height="44" fill="#c9a24a"/>
+            </g>
+          </svg>
+          <span>Dictar sentencia</span>
+        </button>
+        <div class="sentencia">
+          <p class="exp" id="expediente">Expediente sin abrir</p>
+          <p class="fallo" id="fallo" aria-hidden="true">Golpea el mazo y el tribunal fallará.</p>
+          <p class="solo-lector" id="fallo-lector" aria-live="polite"></p>
+        </div>
+        <details class="registro"><summary>Registro de sentencias</summary><ol id="registro"></ol></details>
+      </div>
+      <footer class="pie-hoja">
+        <p class="intriga">Solo faltaba una prueba. Estaba al final del pasillo, detrás de un espejo empañado.</p>
+        <nav class="pasar" aria-label="Pasar página"><button class="boton-hoja" type="button" data-pasar="-1"><svg aria-hidden="true"><use href="#flecha-izq"/></svg> Página anterior</button><span class="folio">— 6 —</span><button class="boton-hoja" type="button" data-pasar="1">Pasar la página <svg aria-hidden="true"><use href="#flecha-der"/></svg></button></nav>
+      </footer>
+    </div>
+  </article>
+
+  <!-- ================= VI · EL ESPEJO ================= -->
+  <article class="hoja" id="espejo" data-cap="Capítulo VI" aria-label="Capítulo VI: El espejo">
+    <div class="hoja-contenido">
+      <header class="cabecera-hoja"><span>El misterio de Alina</span><span>Capítulo VI</span></header>
+      <header class="apertura">
+        <p class="cap-num">Capítulo VI</p>
+        <h2 class="cap-titulo">El espejo</h2>
+        <svg class="ornamento" aria-hidden="true"><use href="#orn"/></svg>
+        <blockquote class="epigrafe"><p>«Espejito, espejito… ¿quién es la más hermosa del reino?»</p><cite>Hermanos Grimm, Blancanieves</cite></blockquote>
+      </header>
+      <div class="narracion">
+        <p class="capitular" data-escribir>Al final del pasillo había un espejo cubierto de vaho. Todas las pruebas llevaban hasta él. El cuervo se quedó callado. La vela tembló.</p>
+        <p data-escribir>Límpialo, si te atreves.</p>
+      </div>
+      <div class="espejo-zona">
+        <div class="espejo-marco">
+          <svg class="espejo-corona" viewBox="0 0 300 90" aria-hidden="true">
+            <path d="M40 88 Q150 18 260 88" fill="none" stroke="#c9a24a" stroke-width="3"/>
+            <path d="M150 4 L160 40 L150 54 L140 40 Z" fill="#c9a24a"/>
+            <path d="M92 74 L98 44 L104 74 M196 74 L202 44 L208 74" fill="none" stroke="#c9a24a" stroke-width="3"/>
+            <circle cx="150" cy="66" r="11" fill="#140d10" stroke="#c9a24a" stroke-width="2.5"/>
+            <circle cx="146" cy="65" r="2.2" fill="#e3183f"/><circle cx="154" cy="65" r="2.2" fill="#e3183f"/>
+          </svg>
+          <div class="espejo-vidrio" id="espejo-vidrio" data-filtro="natural">
+            <video id="espejo-video" playsinline muted></video>
+            <div class="espejo-tinte"></div>
+            <div class="espejo-revela"><p class="espejo-grande">Eres tú.</p><p class="espejo-frase" id="espejo-frase">La más linda del reino.</p></div>
+            <canvas id="espejo-niebla" aria-label="Espejo empañado: pásale el mouse o el dedo para limpiarlo"></canvas>
+          </div>
+          <svg class="espejo-pie" viewBox="0 0 120 40" aria-hidden="true"><use href="#ave" x="30" y="4" width="60" height="30" style="color:#c9a24a"/></svg>
+        </div>
+        <div class="espejo-mandos">
+          <p class="estado" id="espejo-estado" aria-live="polite">Vaho: 100 %</p>
+          <button id="soplo" class="boton boton-chico" type="button">Limpiar de un soplo</button>
+          <button id="empanar" class="boton boton-chico" type="button">Empañar de nuevo</button>
+          <button id="camara" class="boton boton-chico" type="button" aria-pressed="false">Encender la cámara</button>
+          <div class="filtros" id="filtros" role="group" aria-label="Filtro del espejo" hidden>
+            <button class="boton boton-chico" type="button" data-filtro="natural" aria-pressed="true">Natural</button>
+            <button class="boton boton-chico" type="button" data-filtro="gotico" aria-pressed="false">Gótico</button>
+            <button class="boton boton-chico" type="button" data-filtro="sangre" aria-pressed="false">Sangre</button>
+            <button class="boton boton-chico" type="button" data-filtro="neon" aria-pressed="false">Neón</button>
+          </div>
+          <button id="foto" class="boton boton-chico boton-sangre" type="button" disabled>Guardar retrato</button>
+          <p class="nota" id="nota-espejo">La cámara es opcional. La imagen se queda en tu equipo: no se sube ni se guarda sola.</p>
+        </div>
+      </div>
+      <section class="desenlace" id="desenlace" hidden>
+        <p class="capitular">La investigación terminó donde había empezado: en ella. La artista y la jurista, la del orden y la del ruido, la amiga de los cuervos y de las calaveras, la dueña de la criatura del río. Nueve pruebas, un veredicto y un espejo para decir lo mismo: es la más linda del reino. Siempre fuiste tú.</p>
+        <p class="fin">Fin</p>
+        <p class="fin-sub">… o apenas el primer capítulo.</p>
+        <p class="fin-firma">Un libro de James V · <a href="https://github.com/Dio77799/el-misterio-de-alina" target="_blank" rel="noopener">código</a></p>
+        <div class="fin-botones">
+          <button id="cerrar-libro" class="boton" type="button">Cerrar el libro</button>
+          <button class="boton" type="button" data-ir="0">Leer de nuevo</button>
+        </div>
+      </section>
+      <footer class="pie-hoja">
+        <nav class="pasar" aria-label="Pasar página"><button class="boton-hoja" type="button" data-pasar="-1"><svg aria-hidden="true"><use href="#flecha-izq"/></svg> Página anterior</button><span class="folio">— 7 —</span><span></span></nav>
+      </footer>
+    </div>
+  </article>
+</div>
+
+<canvas id="fondo" aria-hidden="true"></canvas>
+<div class="penumbra" aria-hidden="true"></div>
+<div class="relampago" id="relampago" aria-hidden="true"></div>
+<div class="bandada" id="bandada" aria-hidden="true"></div>
+
+<button class="marcapaginas" id="marcapaginas" type="button" aria-expanded="false" aria-controls="indice">Índice</button>
+<nav class="indice" id="indice" aria-label="Índice del libro" hidden>
+  <p class="indice-tit">Índice</p>
+  <ol>
+    <li><a href="#prologo" data-ir="0"><span>Prólogo<small>La noche sin luna</small></span><i></i><b>1</b></a></li>
+    <li><a href="#pruebas" data-ir="1"><span>Capítulo I<small>Las pruebas</small></span><i></i><b>2</b></a></li>
+    <li><a href="#criatura" data-ir="2"><span>Capítulo II<small>La criatura del río</small></span><i></i><b>3</b></a></li>
+    <li><a href="#retrato" data-ir="3"><span>Capítulo III<small>El retrato</small></span><i></i><b>4</b></a></li>
+    <li><a href="#ritual" data-ir="4"><span>Capítulo IV<small>El ritual</small></span><i></i><b>5</b></a></li>
+    <li><a href="#veredicto" data-ir="5"><span>Capítulo V<small>El veredicto</small></span><i></i><b>6</b></a></li>
+    <li><a href="#espejo" data-ir="6"><span>Capítulo VI<small>El espejo</small></span><i></i><b>7</b></a></li>
+  </ol>
+  <p class="indice-nota">También puedes pasar las páginas con las flechas del teclado.</p>
+</nav>
+
+<div class="narrador" id="narrador">
+  <svg id="narrador-svg" viewBox="-80 -126 160 136" role="img" aria-label="El cuervo narrador. Tócalo para que hable."></svg>
+  <p class="dice narrador-dice" id="narrador-dice" aria-live="polite"></p>
+</div>
+
+<button id="mudo" class="mudo" type="button" aria-pressed="false" aria-label="Silenciar"><svg aria-hidden="true"><use href="#ico-sonido"/></svg></button>
+
+<script src="js/base.js"></script>
+<script src="js/dibujos.js"></script>
+<script src="js/prologo.js"></script>
+<script src="js/pruebas.js"></script>
+<script src="js/criatura.js"></script>
+<script src="js/retrato.js"></script>
+<script src="js/ritual.js"></script>
+<script src="js/veredicto.js"></script>
+<script src="js/espejo.js"></script>
+<script src="js/libro.js"></script>
+</body>
+</html>
